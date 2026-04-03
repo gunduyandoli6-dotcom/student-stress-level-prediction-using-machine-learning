@@ -1,0 +1,16 @@
+Step 1: Open Google Colab
+
+👉 Go to: https://colab.research.google.com
+Click New Notebook
+
+Step 1: Install Required Libraries
+!pip install xgboost catboost
+
+Step 2: Upload Your Dataset
+social_media_ajj.csv
+
+Step 3: Fix Dataset Path
+df = pd.read_csv("/content/drive/MyDrive/Dateset /social_media_ajj .csv")
+
+step 4: Click Run and chick the output
+

@@ -1,0 +1,90 @@
+STRESS LEVEL ESTIMATIOM AMOUNG STUDENTS AND SOCIALMEDIA PATTERNS USING MACHINE LEARNING AND NEURAL ARCHITECTURES
+
+ This project predicts student stress levels (Low, Medium, High) using multiple machine learning models based on social media and mental health data.
+
+📌 Overview
+
+This project analyzes student behavior and mental health scores to classify stress levels into:
+
+Low
+Medium
+High
+
+A comparative study of multiple machine learning algorithms is performed to identify the best-performing model.
+
+___ Models Used
+Random Forest
+K-Nearest Neighbors (KNN)
+Logistic Regression
+Support Vector Machine (SVM)
+XGBoost
+CatBoost
+📁 Project Structure
+student-stress-level-prediction/
+│
+├── code/
+│   └── stress_prediction.py
+│
+├── dataset/
+│   └── social_media_ajj.csv
+│
+├── output/
+│   ├── accuracy_graph.png
+│   ├── metrics_graph.png
+│   ├── feature_importance.png
+│   ├── pie_chart.png
+│   └── stress_distribution.png
+│
+├── README.md
+ 
+Technologies Used
+Python
+Pandas
+NumPy
+Matplotlib
+Scikit-learn
+XGBoost
+CatBoost
+🔄 Workflow
+Data Loading from CSV
+Data Preprocessing
+Handling missing values
+Encoding categorical variables
+Feature scaling using StandardScaler
+Label Creation (Low / Medium / High stress)
+Train-Test Split
+Model Training (6 models)
+Model Evaluation using multiple metrics
+Visualization of results
+
+📈Evaluation Metrics
+Accuracy
+Precision
+Recall
+F1-score
+
+📊 Key Features
+Multi-model comparison
+Automatic preprocessing pipeline
+Feature importance analysis
+Stress distribution visualization
+Gender-based stress analysis
+
+▶️ How to Run
+Install required libraries:
+pip install pandas numpy matplotlib scikit-learn xgboost catboost
+Update dataset path in code:
+dataset/social_media_ajj.csv
+Run the program:
+python code/stress_prediction.py
+
+Key Insights
+Ensemble models like Random Forest and CatBoost provide better performance
+Data preprocessing significantly improves accuracy
+Social and behavioral features strongly influence stress levels
+
+Future Improvements
+Increase dataset size for better accuracy
+Hyperparameter tuning
+Deploy as web application
+Integrate with IoT-based monitoring systems
